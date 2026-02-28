@@ -1,0 +1,15 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Diabetes DB",
+      "Group": "Servers",
+      "Host": "db",
+      "Port": 5432,
+      "MaintenanceDB": "diabetes_db",
+      "Username": "postgres",
+      "Password": "password",
+      "SSLMode": "prefer",
+      "SavePassword": true
+    }
+  }
+}
